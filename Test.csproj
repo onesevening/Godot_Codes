@@ -1,0 +1,54 @@
+<Project Sdk="Godot.NET.Sdk/4.6.2">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework Condition=" '$(GodotTargetPlatform)' == 'android' ">net9.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Configurations>Debug;ExportDebug;ExportRelease;Release</Configurations>
+    <Platforms>AnyCPU</Platforms>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include=".config\dotnet-tools.json" />
+    <Content Include=".idea\.idea.Test\.idea\.gitignore" />
+    <Content Include=".idea\.idea.Test\.idea\.name" />
+    <Content Include=".idea\.idea.Test\.idea\encodings.xml" />
+    <Content Include=".idea\.idea.Test\.idea\indexLayout.xml" />
+    <Content Include=".idea\.idea.Test\.idea\projectSettingsUpdater.xml" />
+    <Content Include=".idea\.idea.Test\.idea\workspace.xml" />
+    <Content Include="AssetBundle\Audio\BGM.ogg" />
+    <Content Include="AssetBundle\Audio\BGM.ogg.import" />
+    <Content Include="AssetBundle\Audio\EnemyDeath.mp3" />
+    <Content Include="AssetBundle\Audio\EnemyDeath.mp3.import" />
+    <Content Include="AssetBundle\Audio\GameOver.mp3" />
+    <Content Include="AssetBundle\Audio\GameOver.mp3.import" />
+    <Content Include="AssetBundle\Audio\Gun.mp3" />
+    <Content Include="AssetBundle\Audio\Gun.mp3.import" />
+    <Content Include="AssetBundle\Audio\Running.mp3" />
+    <Content Include="AssetBundle\Audio\Running.mp3.import" />
+    <Content Include="AssetBundle\README" />
+    <Content Include="AssetBundle\Sprites\Bullet.png" />
+    <Content Include="AssetBundle\Sprites\Bullet.png.import" />
+    <Content Include="AssetBundle\Sprites\ForestBackground.png" />
+    <Content Include="AssetBundle\Sprites\ForestBackground.png.import" />
+    <Content Include="AssetBundle\Sprites\Foxy.png" />
+    <Content Include="AssetBundle\Sprites\Foxy.png.import" />
+    <Content Include="AssetBundle\Sprites\Slimer.png" />
+    <Content Include="AssetBundle\Sprites\Slimer.png.import" />
+    <Content Include="AssetBundle\Sprites\SlimerDeath.png" />
+    <Content Include="AssetBundle\Sprites\SlimerDeath.png.import" />
+    <Content Include="AssetBundle\Uranus_Pixel_11Px.ttf" />
+    <Content Include="AssetBundle\Uranus_Pixel_11Px.ttf.import" />
+    <Content Include="project.godot" />
+    <Content Include="Script\GameManager.gd" />
+    <Content Include="Script\GameManager.gd.uid" />
+    <Content Include="Script\player.gd" />
+    <Content Include="Script\player.gd.uid" />
+    <Content Include="Script\shoot.gd" />
+    <Content Include="Script\shoot.gd.uid" />
+    <Content Include="Script\slime.gd" />
+    <Content Include="Script\slime.gd.uid" />
+    <Content Include="Sense\node_2d.tscn" />
+    <Content Include="Sense\Player.tscn" />
+    <Content Include="Sense\Shoot.tscn" />
+    <Content Include="Sense\Slime.tscn" />
+  </ItemGroup>
+</Project>

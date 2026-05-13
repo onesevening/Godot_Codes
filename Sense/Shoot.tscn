@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://uieesmoq82wt"]
+
+[ext_resource type="Script" uid="uid://cpujhw1gmfuv3" path="res://Script/shoot.gd" id="1_5w3c2"]
+[ext_resource type="Texture2D" uid="uid://blktljd0kigwu" path="res://AssetBundle/Sprites/Bullet.png" id="1_bbuvf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5w3c2"]
+size = Vector2(2.9854367, 6)
+
+[node name="Shoot" type="Area2D" unique_id=1367670859 groups=["bullet"]]
+script = ExtResource("1_5w3c2")
+Speed = 300.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=777449491]
+rotation = -1.5707964
+shape = SubResource("RectangleShape2D_5w3c2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2091405391]
+texture = ExtResource("1_bbuvf")

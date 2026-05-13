@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test", "Test.csproj", "{EA256E3D-75CC-421F-A7C4-FEFFC67B0741}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA256E3D-75CC-421F-A7C4-FEFFC67B0741}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA256E3D-75CC-421F-A7C4-FEFFC67B0741}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA256E3D-75CC-421F-A7C4-FEFFC67B0741}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{EA256E3D-75CC-421F-A7C4-FEFFC67B0741}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{EA256E3D-75CC-421F-A7C4-FEFFC67B0741}.ExportRelease|Any CPU.ActiveCfg = Release|Any CPU
+		{EA256E3D-75CC-421F-A7C4-FEFFC67B0741}.ExportRelease|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
